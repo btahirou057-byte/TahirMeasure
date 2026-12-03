@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône : un mètre ruban jaune (boîtier + ruban gradué) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Ruban -->
+    <path android:fillColor="#FFC61A" android:pathData="M58,62 H84 V74 H58 Z" />
+    <!-- Crochet au bout du ruban -->
+    <path android:fillColor="#FFC61A" android:pathData="M83,57 H87 V74 H83 Z" />
+    <!-- Graduations -->
+    <path android:fillColor="#121212"
+        android:pathData="M65,62 h1.6 v6 h-1.6 Z M71,62 h1.6 v4 h-1.6 Z M77,62 h1.6 v6 h-1.6 Z" />
+    <!-- Boîtier -->
+    <path android:fillColor="#FFC61A"
+        android:pathData="M30,34 H58 A6,6 0 0 1 64,40 V68 A6,6 0 0 1 58,74 H30 A6,6 0 0 1 24,68 V40 A6,6 0 0 1 30,34 Z" />
+    <!-- Disque central -->
+    <path android:fillColor="#121212"
+        android:pathData="M44,43 A11,11 0 1 1 43.99,43 Z" />
+    <path android:fillColor="#FFC61A"
+        android:pathData="M44,50 A4,4 0 1 1 43.99,50 Z" />
+</vector>

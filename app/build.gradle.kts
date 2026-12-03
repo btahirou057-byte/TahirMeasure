@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.metreruban"
+    namespace = "com.tahir.measure"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.metreruban"
+        applicationId = "com.tahir.measure"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

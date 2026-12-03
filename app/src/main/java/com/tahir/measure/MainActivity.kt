@@ -1,4 +1,4 @@
-package com.example.metreruban
+package com.tahir.measure
 
 import android.Manifest
 import android.content.pm.PackageManager
